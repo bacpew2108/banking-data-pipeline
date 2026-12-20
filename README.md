@@ -1,6 +1,12 @@
 # banking-data-pipeline
 
-Pipeline dữ liệu giao dịch thẻ ngân hàng theo kiến trúc Medallion:
+Pipeline dữ liệu giao dịch thẻ ngân hàng theo kiến trúc Medallion.
+
+## Kiến trúc tổng thể
+
+![Sơ đồ kiến trúc tổng thể](docs/images/architecture.png)
+
+Luồng dữ liệu chi tiết:
 
 ```
 SQL Server ──(Debezium CDC)──▶ Kafka ──(Spark Streaming)──▶ MinIO Bronze ──(Spark)──▶ MinIO Silver
